@@ -1,8 +1,9 @@
 # on-feed-skills
 
-本仓库收录七个可独立安装的 Agent Skills：
+本仓库收录八个可独立安装的 Agent Skills。
 
 - [`ai-logic-review`](skills/ai-logic-review/)：《AI 逻辑审查》；依据六类固定判例审查 AI 文本中的可确认逻辑偏离，只列原文证据与逻辑关系。
+- [`info-symptom-analysis`](skills/info-symptom-analysis/) 《信息症候分析学》从措辞、行为和数据推断事情发生的条件，解释各方为何这样做，标明依据和假设，支持继续推断或换前提重推。
 - [`knowledge-assembler`](skills/knowledge-assembler/)：知识组装；围绕确认的研究问题，整合多领域知识并写成完整文章。
 - [`life-archive`](skills/life-archive/)：个人档案与访谈工作流。
 - [`self-narrative-restoration`](skills/self-narrative-restoration/)：第一人称自我叙事还原；分析有依据的自我美化、利益包装和叙事越权。
@@ -21,6 +22,14 @@
 ```bash
 npx -y skills add zhj022326-commits/on-feed-skills --skill ai-logic-review --agent "*" -g
 ```
+
+### 安装 info-symptom-analysis
+
+```bash
+npx -y skills add zhj022326-commits/on-feed-skills --skill info-symptom-analysis --agent "*" -g
+```
+
+无需额外运行依赖，截图和文件的可读范围取决于客户端。
 
 ### 安装 life-archive
 
@@ -101,6 +110,10 @@ git clone --depth 1 https://github.com/zhj022326-commits/on-feed-skills.git
 ## ai-logic-review 使用
 
 调用 `$ai-logic-review` 并提供待审 AI 回答；需要确认信念干预、审查标准不对称或形式敏感时，同时提供可比回答。Skill 只输出六类规则中可由输入直接证实的命中项，不做事实裁决、立场评价、反驳、改写或建议。
+
+## info-symptom-analysis 使用
+
+调用 `$info-symptom-analysis` 并附上材料。只发材料时先选分析方向，附上具体问题时直接作答。可以指定社会学、心理学、经济学、政治学中的一个或多个方向，也可以自由提问。详见[使用说明与试用案例](skills/info-symptom-analysis/使用说明与试用案例.md)。
 
 ## video-interactive-learning-lite 使用
 
