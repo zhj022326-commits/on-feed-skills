@@ -5,7 +5,7 @@
 - [`ai-logic-review`](skills/ai-logic-review/)：《AI 逻辑审查》；依据六类固定判例审查 AI 文本中的可确认逻辑偏离，只列原文证据与逻辑关系。
 - [`info-symptom-analysis`](skills/info-symptom-analysis/) 《信息症候分析学》从措辞、行为和数据推断事情发生的条件，解释各方为何这样做，标明依据和假设，支持继续推断或换前提重推。
 - [`knowledge-assembler`](skills/knowledge-assembler/)：知识组装；围绕确认的研究问题，整合多领域知识并写成完整文章。
-- [`life-archive`](skills/life-archive/)：个人档案与访谈工作流。
+- [`life-archive`](skills/life-archive/)：个人资料库与访谈工作流。
 - [`self-narrative-restoration`](skills/self-narrative-restoration/)：第一人称自我叙事还原；分析有依据的自我美化、利益包装和叙事越权。
 - [`strong-personality`](skills/strong-personality/)：《强者人格》；独立审查用户叙事、拆解混乱概念，并围绕现实利益、资源和行动空间给出明确回应。
 - [`thinking-mistake-notebook`](skills/thinking-mistake-notebook/)：《思维错题本》；通过情境模拟和互动复盘观察错误认知的形成与强化。
@@ -31,7 +31,7 @@ npx -y skills add zhj022326-commits/on-feed-skills --skill info-symptom-analysis
 
 无需额外运行依赖，截图和文件的可读范围取决于客户端。
 
-### 安装 life-archive
+### 安装个人资料库（life-archive）
 
 ```bash
 npx -y skills add zhj022326-commits/on-feed-skills --skill life-archive --agent "*" -g
@@ -89,23 +89,23 @@ git clone --depth 1 https://github.com/zhj022326-commits/on-feed-skills.git
 
 随后把 `skills/<skill-name>/` 整个目录复制到目标 Agent 的技能目录；轻量版的 `references/` 也要一起保留。豆包等要求上传文件的平台，应按其导入方式上传轻量版 ZIP。
 
-### 手动安装 life-archive
+### 手动安装个人资料库（life-archive）
 
 1. 在本仓库点击 **Code → Download ZIP** 并解压。
 2. 将解压目录中的整个 `skills/life-archive/` 文件夹复制到目标 Agent 的技能目录。不要只复制 `SKILL.md`；`references/` 和 `assets/` 也要保留。
 3. Codex 默认的用户级位置是 `%USERPROFILE%\.codex\skills\life-archive\`。项目级安装可放在项目的 `.agents/skills/life-archive/`。其他 Agent 请使用其文档指定的技能目录。
 4. 确认最终路径中直接包含 `life-archive\SKILL.md`，不要多套一层 `skills/life-archive`；然后重启 Agent 或开启新会话。
 
-### 在豆包工作中使用 life-archive
+### 在豆包工作中使用个人资料库（life-archive）
 
 在豆包工作里通过其技能安装入口引用公开 GitHub 仓库，并选择 `life-archive`。若当前安装方式要求本地文件，则按上面的“手动安装”说明导入 `skills/life-archive/`。安装后在技能列表中显式调用；如果宿主把“选中”与“执行”分成两个动作，需使用它的调用入口。
 
-## life-archive 使用
+## 个人资料库使用
 
 - 显式空调用：归档当前对话。
 - 调用时附加“访谈”：启动人生访谈。
 
-首次调用时可选择输入已有档案的完整路径，或创建新档案。新档案会在所选位置下使用带随机后缀的文件夹名；安装版 `SKILL.md` 保存当前路径，公开仓库不保存个人路径。档案绑定后正常使用不更换路径；用户手动移动档案时，可明确要求重新定位，技能核对档案编号后更新路径。卸载重装并重新初始化可选择旧档案或新档案；单开新对话不会重置位置。云端运行环境必须能访问所选存储位置；它不能自动读写用户电脑上不可访问的本地盘符。
+首次调用时可选择输入已有资料库的完整路径，或创建新资料库。新资料库的文件夹名为 `个人资料库-{随机码}`；安装版 `SKILL.md` 保存当前路径，公开仓库不保存个人路径。资料库绑定后正常使用不更换路径；用户手动移动资料库时，可明确要求重新定位，技能核对资料库编号后更新路径。卸载重装并重新初始化可选择旧资料库或新资料库；单开新对话不会重置位置。云端运行环境必须能访问所选存储位置；它不能自动读写用户电脑上不可访问的本地盘符。
 
 ## ai-logic-review 使用
 
@@ -119,11 +119,11 @@ git clone --depth 1 https://github.com/zhj022326-commits/on-feed-skills.git
 
 用户提供视频链接后，宿主取得完整文字稿，Skill 判断稿件是否可用、整理视频中的知识，并按领学、启发、测验、实践、复述五种模式互动教学。内容严重混乱时停止并交还选择权；教学不擅自扩充视频没有的知识。
 
-## life-archive 数据
+## 个人资料库数据
 
-本仓库只包含 Skill 指令、规则和空白模板，不包含任何个人档案。用户档案应保存在用户自己指定的位置，不要提交到本仓库。
+本仓库只包含 Skill 指令、规则和空白模板，不包含任何个人资料库。用户资料应保存在用户自己指定的位置，不要提交到本仓库。
 
-## life-archive 结构
+## 个人资料库结构
 
 ```text
 skills/life-archive/
