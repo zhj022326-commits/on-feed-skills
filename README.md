@@ -1,8 +1,7 @@
 # on-feed-skills
 
-本仓库收录九个可独立安装的 Agent Skills。
+本仓库收录八个可独立安装的 Agent Skills。
 
-- [`belief-coach`](skills/belief-coach/) 信念构建课程辅导员，依据课程原文答疑，帮助学员梳理利益排序、构建信念和复盘行动。
 - [`ai-logic-review`](skills/ai-logic-review/)：《AI 逻辑审查》；依据六类固定判例审查 AI 文本中的可确认逻辑偏离，只列原文证据与逻辑关系。
 - [`info-symptom-analysis`](skills/info-symptom-analysis/) 《信息症候分析学》从措辞、行为和数据推断事情发生的条件，解释各方为何这样做，标明依据和假设，支持继续推断或换前提重推。
 - [`knowledge-assembler`](skills/knowledge-assembler/)：知识组装；围绕确认的研究问题，整合多领域知识并写成完整文章。
@@ -13,14 +12,6 @@
 - [`video-interactive-learning-lite`](skills/video-interactive-learning-lite/)：《信息流学习机·轻量版》，面向豆包等原生支持从视频链接取得完整文字稿的 Agent，负责质量判断、知识整理和互动教学。
 
 本仓库不包含带视频提取程序的《信息流学习机》完整版。完整版位于 [no-feed-skills](https://github.com/zhj022326-commits/no-feed-skills/tree/main/skills/video-interactive-learning)。
-
-## belief-coach 使用
-
-单独安装请运行 `npx -y skills add zhj022326-commits/on-feed-skills --skill belief-coach -g`。
-
-调用示例为 `$belief-coach 请结合课程原文解释情感负债的成立条件。`
-
-随包提供课程原文。检索与引文核对脚本使用 Python 3 标准库，重新解析 Word 底本时另需 python-docx。普通对话由模型自审。
 
 ## 安装
 
